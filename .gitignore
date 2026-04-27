@@ -1,0 +1,6 @@
+venv/
+.idea/
+__pycache__/
+*.pyc
+*.pkl
+credit_risk_dataset.csv
